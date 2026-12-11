@@ -1,7 +1,3 @@
-Here is the complete `README.md` for your **EyeSync** project, followed by the one-line GitHub description.
-
-***
-
 # EyeSync: Mabanag Optical's Centralized Information System
 
 ## 📌 Brief Description
