@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.sidebar-icon { color: #aabf8b; }
+
+.animate-fade-in { 
+    animation: fade-in 0.4s ease-out forwards; 
+}
+
+::-webkit-scrollbar { 
+    width: 8px; 
+}
+
+::-webkit-scrollbar-thumb { 
+    background-color: #4b6d7e;
+    border-radius: 8px; 
+}
+
+::-webkit-scrollbar-track {
+    background-color: #e1e1e1; 
+}
+.btn-primary {
+    background-color: #0891b2;
+    color: #fff;
+    font-weight: bold;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 9999px; 
+    box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.1), 0 4px 6px -2px rgba(16, 185, 129, 0.05); /* Tailwind shadow-lg */
+    transition: 
+        background-color 0.2s, 
+        box-shadow 0.2s, 
+        transform 0.2s;
+    transform: scale(1);
+}
+
+.btn-primary:hover {
+    background-color: #22d3ee; /* Tailwind hover:bg-cyan-500 */
+    box-shadow: 0 20px 25px -5px rgba(16, 185, 129, 0.15), 0 8px 10px -6px rgba(16, 185, 129, 0.08); /* Tailwind hover:shadow-xl */
+    transform: scale(1.05); /* Tailwind hover:scale-105 */
+}
+
+.status-partially {
+    color: #000000;
+    background-color: #FFA500;
+}
+
+.status-fully {
+    color: #000000;
+    background-color: #198754;
+}
+
+.status-awaiting {
+    color: #000000;
+    background-color: #38BDF8;
+}
+
+.status-received {
+    color: #000;
+    background-color: #4CAF50;
+}
+
+.status-unclaimed {
+    color: #000000;
+    background-color: #F44336;
+}
+
+.status-claimed {
+    color: #000;
+    background-color: #2196F3;
+}
+
+.status {
+    display: inline-block;
+    padding: 0.25em 0.4em;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.25rem;
+}

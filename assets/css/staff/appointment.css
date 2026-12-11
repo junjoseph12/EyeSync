@@ -1,0 +1,49 @@
+body { 
+    font-family: 'Poppins', sans-serif; 
+}
+
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.sidebar-icon { color: #aabf8b; }
+
+.animate-fade-in { 
+    animation: fade-in 0.4s ease-out forwards; 
+}
+
+::-webkit-scrollbar { 
+    width: 8px; 
+}
+
+::-webkit-scrollbar-thumb { 
+    background-color: #4b6d7e;
+    border-radius: 8px; 
+}
+
+::-webkit-scrollbar-track {
+    background-color: #e1e1e1; 
+}
+.btn-primary {
+    background-color: #0891b2; /* Tailwind bg-cyan-600 */
+    color: #fff; /* Tailwind text-white */
+    font-weight: bold; /* Tailwind font-bold */
+    padding-top: 0.75rem; /* Tailwind py-3 */
+    padding-bottom: 0.75rem;
+    padding-left: 2rem; /* Tailwind px-8 */
+    padding-right: 2rem;
+    border-radius: 9999px; /* Tailwind rounded-full */
+    box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.1), 0 4px 6px -2px rgba(16, 185, 129, 0.05); /* Tailwind shadow-lg */
+    transition: 
+        background-color 0.2s, 
+        box-shadow 0.2s, 
+        transform 0.2s;
+    transform: scale(1);
+}
+
+.btn-primary:hover {
+    background-color: #22d3ee; /* Tailwind hover:bg-cyan-500 */
+    box-shadow: 0 20px 25px -5px rgba(16, 185, 129, 0.15), 0 8px 10px -6px rgba(16, 185, 129, 0.08); /* Tailwind hover:shadow-xl */
+    transform: scale(1.05); /* Tailwind hover:scale-105 */
+}
